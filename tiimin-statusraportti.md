@@ -28,7 +28,9 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |Versiohallinta + lähdekoodi| 	   |                   |               |                      	          |
 |Tehtävien hallinta  |              |                   |               |             |	 			
 |Kommunikaatio toimeksiantalle|     |                   |               |            | 				
-|Projektidokumentaatio|             |                   |               |              |
+## Projektidokumentaatio  
+|Osa-alue           |   Tarkennus  |  Hyväksytty pvm   |  Hyväksynyt   |  Vastuullinen (Tiimin puolesta) |
+|-------------------|---------------|-------------------|---------------|--------------------------------|
 |Osa-alue|                          |                   |               |               |
 |Salassapitosopimus |               |                   |               |             |	 			
 |Esiprojektisuunnitelma|            |                   |               |              | 			
