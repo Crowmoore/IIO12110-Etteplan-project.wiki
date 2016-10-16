@@ -24,8 +24,8 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 |Osa-alue           |    Tarkennus |    Hyväksytty pvm |    Hyväksynyt |    Vastuullinen (Tiimin puolesta)|
 |-------------------|--------------|-------------------|---------------|----------------------------------|
-|Työskentelytilat   |              |                   |               |	                          |
-|Työkalut ja koneet |              | 		       |               |                                  |
+|Työskentelytilat   |322B / 2  |12.10.2016|Marko Rintamäki |Joel Kortelainen    |
+|Työkalut ja koneet |Tällä hetkellä tiloissa 5 konetta, 2 puuttuu |   |        |                 |
 |Versiohallinta + lähdekoodi| 	Gitlab   |       5.10.2016            |       Kimmo Valkonen        |   Joel Kortelainen               	          |
 |Tehtävien hallinta  |              |                   |               |             |	 			
 |Kommunikaatio toimeksiantalle| Slack & e-mail    |                   |               |            | 				
