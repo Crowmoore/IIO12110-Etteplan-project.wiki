@@ -4,15 +4,15 @@
 Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut. Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyväksyvä osapuolta pitää myös informoida ja tarvittaessa järjestää katselmointitilaisuus. Tärkeintä on, että alla olevat vaiheet saadaan täyttymään. (Jos projektissa ei koeta tarvetta joillekkin alla olevista voidaan ne kuitata yhdessä ohjaajan ja tilaajan kanssa)
 ## Tiimin yleistilanne
 
-    Prestudy aloitettu, tavoitteena saada valmiiksi viikolla 42
+Prestudy aloitettu, tavoitteena saada valmiiksi viikolla 42
 
 ## Edistymisiä
 
-    Gitlabin workflow alkaa olemaan hallussa, pieniä taskeja tehty ja wikiä kirjoitettu
+Gitlabin workflow alkaa olemaan hallussa, pieniä taskeja tehty ja wikiä kirjoitettu
 
 ## Ongelmia
 
-    Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdollisesti siihen ei vain reagoida.
+Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdollisesti siihen ei vain reagoida.
 
 ## Esteitä
 
