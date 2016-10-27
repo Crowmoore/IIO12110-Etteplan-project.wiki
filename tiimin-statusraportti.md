@@ -4,16 +4,22 @@
 Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut. Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyväksyvä osapuolta pitää myös informoida ja tarvittaessa järjestää katselmointitilaisuus. Tärkeintä on, että alla olevat vaiheet saadaan täyttymään. (Jos projektissa ei koeta tarvetta joillekkin alla olevista voidaan ne kuitata yhdessä ohjaajan ja tilaajan kanssa)
 ## Tiimin yleistilanne
 
-Prestudy viimeistä aihetta vaille valmis. Projektisuunnitelma määritelty. Seuraavaksi prestudyn läpikäynti asiakkaan kanssa sekä sopimuksen ja projektisuunnitelman kirjoittaminen.
+vko 42 - Prestudy viimeistä aihetta vaille valmis. Projektisuunnitelma määritelty. Seuraavaksi prestudyn läpikäynti asiakkaan kanssa sekä sopimuksen ja projektisuunnitelman kirjoittaminen.  
+
+vko 43 - Sopimus allekirjoitettu. Projektisuunnitelman ja vaatimusmäärittelyn kirjoittaminen seuraavana listalla.
 
 ## Edistymisiä
 
-Gitlabin workflow alkaa olemaan hallussa, pieniä taskeja tehty ja wikiä kirjoitettu.
-Prestudyn aihealueet antavat hyviä ideoita projektin toteuttamiselle.
+vko 42 - Gitlabin workflow alkaa olemaan hallussa, pieniä taskeja tehty ja wikiä kirjoitettu.
+Prestudyn aihealueet antavat hyviä ideoita projektin toteuttamiselle.  
+
+vko 43 - Projektin toteutustapa lyöty lukkoon.
 
 ## Ongelmia
 
-Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdollisesti siihen ei vain reagoida.
+vko 42 - Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdollisesti siihen ei vain reagoida.  
+
+vko 43 - 
 
 ## Esteitä
 
@@ -31,8 +37,8 @@ Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdo
 ## Projektidokumentaatio  
 |Osa-alue           |   Tarkennus  |  Hyväksytty pvm   |  Hyväksynyt   |  Vastuullinen (Tiimin puolesta) |
 |-------------------|---------------|-------------------|---------------|--------------------------------|
-|Esitutkimus| Hardware- ja software vaihtoehdot, valmiit toteutukset, käyttötapaukset |      |      |Joel Kortelainen        |
-|Salassapitosopimus |               |                   |               |             |	 			
+|Esitutkimus| Hardware- ja software vaihtoehdot, valmiit toteutukset, käyttötapaukset | 26.10.2016| Kimmo Valkonen |Joel Kortelainen        |
+|Projektisopimus |   | 26.08.2016  | Kimmo Valkonen & Marko Rintamäki | Joel Kortelainen |	 			
 |Esiprojektisuunnitelma|            |                   |               |              | 			
 |Esivaatimusmäärittely |           |                    |               |             |				
 |Projektisuunnitelma |             |                   |                |            | 				
