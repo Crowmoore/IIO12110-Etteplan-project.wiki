@@ -9,14 +9,14 @@ vko 43 - Sopimus allekirjoitettu. Projektisuunnitelman ja vaatimusmäärittelyn 
 
 vko 44 - Raporttien kirjoittamista. Tarkoituksena oli kokoontua tiimin kanssa tutkimaan mahdollisia toteutustapoja ja teknologioita, mutta jouduttiin siirtämään seuraavalle viikolle aikatauluongelmien vuoksi. 
 
-## Edistymisiä
+vko 45 - Projektisuunnitelma lähes valmis. Projektin prestudy repositorio perustettu ja commit-ohjeet kirjoitettu. Aloitettu protojen ja demojen tekeminen seuraavanlaisilla työnjaoilla:
 
-vko 42 - Gitlabin workflow alkaa olemaan hallussa, pieniä taskeja tehty ja wikiä kirjoitettu.
-Prestudyn aihealueet antavat hyviä ideoita projektin toteuttamiselle.  
+- UI-prototyyppi Material Designia hyödyntäen - Joel Kortelainen
+- JIRA REST API:n käyttö - Vesa Kivistö
+- Halutun informaation hakeminen eri lähteistä - Olli Rimpineva
+- Tarvittavat testityökalut - Toni Pajukanta
 
-vko 43 - Projektin toteutustapa lyöty lukkoon.
-
-vko 44 - Projektisuunnitelman ensimmäinen versio kutakuinkin valmis.
+Dokumenteista seuraavana vuorossa Vaatimusmäärittely.
 
 ## Ongelmia
 
@@ -25,6 +25,8 @@ vko 42 - Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan 
 vko 43 - 
 
 vko 44 - Koska projektiryhmä koostuu kahden eri ryhmän jäsenistä, on kohtuullisen vaikeaa löytää kaikille sopivaa ajankohtaa tapaamisiin. Oikeastaan ainoa vaihtoehto on keskiviikko, ja siihen sattui tällä viikolla turvallisuusmessujen luennot.
+
+vko 45 -
 
 ## Esteitä
 
@@ -43,11 +45,8 @@ vko 44 - Koska projektiryhmä koostuu kahden eri ryhmän jäsenistä, on kohtuul
 |Osa-alue           |   Tarkennus  |  Hyväksytty pvm   |  Hyväksynyt   |  Vastuullinen (Tiimin puolesta) |
 |-------------------|---------------|-------------------|---------------|--------------------------------|
 |Esitutkimus| Hardware- ja software vaihtoehdot, valmiit toteutukset, käyttötapaukset | 26.10.2016| Kimmo Valkonen |Joel Kortelainen        |
-|Projektisopimus |   | 26.10.2016  | Kimmo Valkonen & Marko Rintamäki | Joel Kortelainen |	 			
-|Esiprojektisuunnitelma|            |                   |               |              | 			
-|Esivaatimusmäärittely |           |                    |               |             |				
-|Projektisuunnitelma |             |                   |                |            | 				
-|Esivaatimusmäärittely|            |                   |               |            | 				
+|Projektisopimus |   | 26.10.2016  | Kimmo Valkonen & Marko Rintamäki | Joel Kortelainen |	 								
+|Projektisuunnitelma |             |                   |                |            | 						
 |Vaatimusmäärittely |              |                   |               |             |				
 |Testaussuunnitelma |              |                   |                |             |				
 |Julkaisusuunnitelma |             |                   |                |             |				
