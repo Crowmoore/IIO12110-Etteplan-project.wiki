@@ -41,6 +41,8 @@ vko 46 -
 
 ## Tuntikirjaukset
 
+Tähän osioon päivitetään tuntikirjaukset aina sunnuntaisin
+
 [Tuntikirjausraportti](http://student.labranet.jamk.fi/~H3090/etteplan/tuntikirjaukset/toggl1.pdf) sisältää seuraavat henkilöt: Joel, Miro, Toni, Matias
 
 [Tuntikirjausraportti](http://student.labranet.jamk.fi/~H3090/etteplan/tuntikirjaukset/toggl2.pdf) sisältää seuraavat henkilöt: Vesa, Olli, Markus
