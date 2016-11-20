@@ -18,6 +18,11 @@ vko 45 - Projektisuunnitelma lähes valmis. Projektin prestudy repositorio perus
 
 Dokumenteista seuraavana vuorossa Vaatimusmäärittely.
 
+vko 46 - Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysyä asiakkaalta muutamia yksityiskohtia. UI-prototyyppi näyttää RSS feedejä halutusta lähteestä. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. Uusia taskeja:
+
+- YQL:ään tutustuminen ja sen testaaminen - Markus Malm
+- Admin-paneelin prototyypin tekeminen - Joel Kortelainen
+
 ## Ongelmia
 
 vko 42 - Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdollisesti siihen ei vain reagoida.  
@@ -28,9 +33,17 @@ vko 44 - Koska projektiryhmä koostuu kahden eri ryhmän jäsenistä, on kohtuul
 
 vko 45 -
 
+vko 46 - Tuntikirjauksien merkkaus on retuperällä
+
 ## Esteitä
 
 -
+
+## Tuntikirjaukset
+
+[Tuntikirjausraportti](http://student.labranet.jamk.fi/~H3090/etteplan/tuntikirjaukset/toggl1.pdf) sisältää seuraavat henkilöt: Joel, Miro, Toni, Matias
+
+[Tuntikirjausraportti](http://student.labranet.jamk.fi/~H3090/etteplan/tuntikirjaukset/toggl2.pdf) sisältää seuraavat henkilöt: Vesa, Olli, Markus
 
 ## Katselmoinnit
 
