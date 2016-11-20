@@ -33,7 +33,7 @@ vko 44 - Koska projektiryhmä koostuu kahden eri ryhmän jäsenistä, on kohtuul
 
 vko 45 -
 
-vko 46 - Tuntikirjauksien merkkaus on retuperällä
+vko 46 -
 
 ## Esteitä
 
