@@ -6,6 +6,11 @@
 ### Vko 46
 Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysyä asiakkaalta muutamia yksityiskohtia. UI-prototyyppi näyttää RSS feedejä halutusta lähteestä. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
 
+Ongelmia:  
+Tuntikirjauksien kirjaaminen
+
+
+Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabin avoimien taskien listasta. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas viikon lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:. Jos tavoite on kesken siirtyy se seuraavalle viikolle statuksella :thumbsdown:.
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
 |Admin paneelin prototyyppi |Joel Kortelainen   |:thumbsup:   |
@@ -14,10 +19,6 @@ Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysy�
 |Testityökaluihin tutustuminen |Toni Pajukanta  |     |
 |Informaation keruu eri lähteistä |Olli Rimpineva |     |
 |Rasberryn boottaaminen Kiosk tilaan|Matias Kivikoura |    |
-
-Ongelmia:  
-
-Tuntikirjauksien kirjaaminen
 
 ---------------------------------------------------
 
