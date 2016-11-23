@@ -8,15 +8,11 @@ vko 46 - Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vie
 - YQL:ään tutustuminen ja sen testaaminen - Markus Malm
 - Admin-paneelin prototyypin tekeminen - Joel Kortelainen
 
+Ongelmia:  
+
+---------------------------------------------------
+
 [Vanhat raportit](vanhat-raportit)
-
-## Ongelmia
-
-vko 46 -
-
-## Esteitä
-
--
 
 ## Tuntikirjaukset
 
