@@ -4,10 +4,7 @@
 ## Tiimin yleistilanne
 
 ### Vko 46
-Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysyä asiakkaalta muutamia yksityiskohtia. UI-prototyyppi näyttää RSS feedejä halutusta lähteestä. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. Uusia taskeja:
-
-- YQL:ään tutustuminen ja sen testaaminen - Markus Malm
-- Admin-paneelin prototyypin tekeminen - Joel Kortelainen
+Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysyä asiakkaalta muutamia yksityiskohtia. UI-prototyyppi näyttää RSS feedejä halutusta lähteestä. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
 
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
