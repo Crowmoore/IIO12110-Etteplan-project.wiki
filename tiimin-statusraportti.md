@@ -21,7 +21,7 @@ Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabi
 |JIRA REST API:n testaaminen|Vesa Kivistö   |      |
 |Testityökaluihin tutustuminen |Toni Pajukanta  |     |
 |Informaation keruu eri lähteistä |Olli Rimpineva |     |
-|Rasberryn boottaaminen Kiosk tilaan|Matias Kivikoura |    |
+|Raspberryn boottaaminen Kiosk tilaan|Matias Kivikoura |    |
 
 ---------------------------------------------------
 
