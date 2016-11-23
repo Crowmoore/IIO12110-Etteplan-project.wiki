@@ -9,7 +9,7 @@ Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysy�
 Ongelmia:  
 Tuntikirjauksien kirjaaminen
 
-
+Tavoitteet:  
 Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabin avoimien taskien listasta. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas viikon lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:. Jos tavoite on kesken siirtyy se seuraavalle viikolle statuksella :thumbsdown:.
 
 |Tavoite   |Vastuuhenkilö   |Status    |
