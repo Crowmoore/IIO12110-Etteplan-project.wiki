@@ -23,6 +23,8 @@ vko 46 - Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vie
 - YQL:ään tutustuminen ja sen testaaminen - Markus Malm
 - Admin-paneelin prototyypin tekeminen - Joel Kortelainen
 
+[Vanhat raportit](vanhat-raportit)
+
 ## Ongelmia
 
 vko 42 - Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdollisesti siihen ei vain reagoida.  
