@@ -12,12 +12,6 @@ vko 46 - Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vie
 
 ## Ongelmia
 
-vko 43 - 
-
-vko 44 - Koska projektiryhmä koostuu kahden eri ryhmän jäsenistä, on kohtuullisen vaikeaa löytää kaikille sopivaa ajankohtaa tapaamisiin. Oikeastaan ainoa vaihtoehto on keskiviikko, ja siihen sattui tällä viikolla turvallisuusmessujen luennot.
-
-vko 45 -
-
 vko 46 -
 
 ## Esteitä
