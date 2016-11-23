@@ -8,7 +8,18 @@ vko 46 - Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vie
 - YQL:ään tutustuminen ja sen testaaminen - Markus Malm
 - Admin-paneelin prototyypin tekeminen - Joel Kortelainen
 
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|Admin paneelin prototyyppi |Joel Kortelainen   |:thumbsup:   |
+|YQL tutustuminen/testaaminen |Markus Malm    |    |
+|JIRA REST API:n testaaminen|Vesa Kivistö   |      |
+|Testityökaluihin tutustuminen |Toni Pajukanta  |     |
+|Informaation keruu eri lähteistä |Olli Rimpineva |     |
+|Rasberryn boottaaminen Kiosk tilaan|Matias Kivikoura |    |
+
 Ongelmia:  
+
+Tuntikirjauksien kirjaaminen
 
 ---------------------------------------------------
 
