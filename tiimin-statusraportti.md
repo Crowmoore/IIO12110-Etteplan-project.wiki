@@ -15,6 +15,8 @@ Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabi
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
 |Admin paneelin prototyyppi |Joel Kortelainen   |:thumbsup:   |
+|Projektisuunnitelman viimeistely |Joel Kortelainen  |    |
+|Vaatimusmäärittelyn viimeistely |Joel Kortelainen |   |
 |YQL tutustuminen/testaaminen |Markus Malm    |    |
 |JIRA REST API:n testaaminen|Vesa Kivistö   |      |
 |Testityökaluihin tutustuminen |Toni Pajukanta  |     |
