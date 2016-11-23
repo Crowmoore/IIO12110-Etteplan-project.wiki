@@ -12,8 +12,6 @@ vko 46 - Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vie
 
 ## Ongelmia
 
-vko 42 - Isoin ongelma tuntuu olemaan kommunikaatio. Slack ei tunnu tavoittavan tai mahdollisesti siihen ei vain reagoida.  
-
 vko 43 - 
 
 vko 44 - Koska projektiryhmä koostuu kahden eri ryhmän jäsenistä, on kohtuullisen vaikeaa löytää kaikille sopivaa ajankohtaa tapaamisiin. Oikeastaan ainoa vaihtoehto on keskiviikko, ja siihen sattui tällä viikolla turvallisuusmessujen luennot.
