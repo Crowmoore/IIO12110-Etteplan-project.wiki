@@ -3,6 +3,25 @@
 
 ## Tiimin yleistilanne
 
+### Vko 47
+Projektisuunnitelma valmis. Statusraportti refaktoroitu uuteen uskoon. Asiakkaan kanssa sovittu tapaaminen tulevalle keskiviikolle. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
+
+Ongelmia:  
+
+Tavoitteet:  
+Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabin avoimien taskien listasta. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas viikon lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:. Jos tavoite on kesken siirtyy se seuraavalle viikolle statuksella :thumbsdown:.
+
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|Vaatimusmäärittelyn viimeistely |Joel Kortelainen |:thumbsdown:   |
+|YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
+|JIRA REST API:n testaaminen|Vesa Kivistö   |:thumbsdown:      |
+|Testityökaluihin tutustuminen |Toni Pajukanta  |:thumbsdown:     |
+|Informaation keruu eri lähteistä |Olli Rimpineva |:thumbsdown:     |
+|Raspberryn boottaaminen Kiosk tilaan|Matias Kivikoura |:thumbsdown:    |
+
+---------------------------------------------------
+
 ### Vko 46
 Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysyä asiakkaalta muutamia yksityiskohtia. UI-prototyyppi näyttää RSS feedejä halutusta lähteestä. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
 
@@ -15,13 +34,13 @@ Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabi
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
 |Admin paneelin prototyyppi |Joel Kortelainen   |:thumbsup:   |
-|Projektisuunnitelman viimeistely |Joel Kortelainen  |    |
-|Vaatimusmäärittelyn viimeistely |Joel Kortelainen |   |
-|YQL tutustuminen/testaaminen |Markus Malm    |    |
-|JIRA REST API:n testaaminen|Vesa Kivistö   |      |
-|Testityökaluihin tutustuminen |Toni Pajukanta  |     |
-|Informaation keruu eri lähteistä |Olli Rimpineva |     |
-|Raspberryn boottaaminen Kiosk tilaan|Matias Kivikoura |    |
+|Projektisuunnitelman viimeistely |Joel Kortelainen  |:thumbsup:    |
+|Vaatimusmäärittelyn viimeistely |Joel Kortelainen |:thumbsdown:   |
+|YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
+|JIRA REST API:n testaaminen|Vesa Kivistö   |:thumbsdown:      |
+|Testityökaluihin tutustuminen |Toni Pajukanta  |:thumbsdown:     |
+|Informaation keruu eri lähteistä |Olli Rimpineva |:thumbsdown:     |
+|Raspberryn boottaaminen Kiosk tilaan|Matias Kivikoura |:thumbsdown:    |
 
 ---------------------------------------------------
 
