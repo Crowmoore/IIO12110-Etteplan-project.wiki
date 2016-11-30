@@ -13,7 +13,8 @@ Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabi
 
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
-|Prototyyppien koodin refaktorointi |Joel Kortelainen |   |
+|Live feed tuki prototyyppiin|Joel Kortelainen| |
+|Prototyyppien koodin refaktorointi |Joel Kortelainen |:thumbsup:  |
 |Vaatimusmäärittelyn viimeistely |Joel Kortelainen |:thumbsup:   |
 |YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
 |JIRA REST API:n testaaminen|Vesa Kivistö   |:thumbsdown:      |
