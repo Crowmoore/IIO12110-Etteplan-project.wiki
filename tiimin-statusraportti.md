@@ -71,8 +71,8 @@ Tähän osioon päivitetään tuntikirjaukset aina sunnuntaisin
 |-------------------|---------------|-------------------|---------------|--------------------------------|
 |Esitutkimus| Hardware- ja software vaihtoehdot, valmiit toteutukset, käyttötapaukset | 26.10.2016| Kimmo Valkonen |Joel Kortelainen        |
 |Projektisopimus |   | 26.10.2016  | Kimmo Valkonen & Marko Rintamäki | Joel Kortelainen |	 								
-|Projektisuunnitelma |             |                   |                |            | 						
-|Vaatimusmäärittely |              |                   |               |             |				
+|Projektisuunnitelma |  | 30.11.2016 | Kimmo Valkonen  | Joel Kortelainen | 						
+|Vaatimusmäärittely |  | 30.11.2016 | Kimmo Valkonen | Joel Kortelainen |				
 |Testaussuunnitelma |              |                   |                |             |				
 |Julkaisusuunnitelma |             |                   |                |             |				
 |Lähdekoodi | Gitlab | 5.10.2016 | Kimmo Valkonen | Joel Kortelainen | 				
