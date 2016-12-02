@@ -21,7 +21,7 @@ Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabi
 |Testityökaluihin tutustuminen |Toni Pajukanta  |:thumbsdown:     |
 |QR-koodien generointi |Olli Rimpineva |     |
 |Informaation keruu eri lähteistä |Olli Rimpineva |:thumbsdown:     |
-|Raspberryn boottaaminen Kiosk tilaan|Matias Kivikoura |:thumbsdown:    |
+|Raspberryn boottaaminen Kiosk tilaan|Matias Kivikoura |:thumbsup:    |
 
 ---------------------------------------------------
 
