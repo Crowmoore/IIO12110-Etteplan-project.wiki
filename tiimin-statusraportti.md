@@ -3,6 +3,26 @@
 
 ## Tiimin yleistilanne
 
+### Vko 48
+Asiakkaan kanssa käyty projektisuunnitelma ja vaatimusmäärittely läpi. Projektin kick-off sovittu keskiviikolle 14.12. josta alkaa sprint 0. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
+
+Ongelmia:  
+
+Tavoitteet:  
+Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabin avoimien taskien listasta. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas viikon lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:. Jos tavoite on kesken siirtyy se seuraavalle viikolle statuksella :thumbsdown:.
+
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|Ember.js tutustuminen|Joel Kortelainen| |
+|Gitlab pipelines tutustuminen |Joel Kortelainen | |
+|YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
+|JIRA REST API:n testaaminen|Vesa Kivistö   |:thumbsdown:      |
+|Testityökaluihin tutustuminen |Toni Pajukanta  |:thumbsdown:     |
+|QR-koodien generointi |Olli Rimpineva |     |
+|Informaation keruu eri lähteistä |Olli Rimpineva |:thumbsdown:     |
+
+---------------------------------------------------
+
 ### Vko 47
 Projektisuunnitelma valmis. Statusraportti refaktoroitu uuteen uskoon. Asiakkaan kanssa sovittu tapaaminen tulevalle keskiviikolle. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
 
@@ -13,7 +33,7 @@ Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabi
 
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
-|Live feed tuki prototyyppiin|Joel Kortelainen| |
+|Live feed tuki prototyyppiin|Joel Kortelainen|:thumbsup: |
 |Prototyyppien koodin refaktorointi |Joel Kortelainen |:thumbsup:  |
 |Vaatimusmäärittelyn viimeistely |Joel Kortelainen |:thumbsup:   |
 |YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
