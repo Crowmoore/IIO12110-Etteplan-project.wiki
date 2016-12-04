@@ -1,5 +1,28 @@
 # Vanhat raportit
 
+
+### Vko 46
+Vaatimusmäärittely on saanut jonkin verran sisältöä, tarvitsee vielä kysyä asiakkaalta muutamia yksityiskohtia. UI-prototyyppi näyttää RSS feedejä halutusta lähteestä. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
+
+Ongelmia:  
+Tuntikirjauksien kirjaaminen
+
+Tavoitteet:  
+Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabin avoimien taskien listasta. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas viikon lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:. Jos tavoite on kesken siirtyy se seuraavalle viikolle statuksella :thumbsdown:.
+
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|Admin paneelin prototyyppi |Joel Kortelainen   |:thumbsup:   |
+|Projektisuunnitelman viimeistely |Joel Kortelainen  |:thumbsup:    |
+|Vaatimusmäärittelyn viimeistely |Joel Kortelainen |:thumbsdown:   |
+|YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
+|JIRA REST API:n testaaminen|Vesa Kivistö   |:thumbsdown:      |
+|Testityökaluihin tutustuminen |Toni Pajukanta  |:thumbsdown:     |
+|Informaation keruu eri lähteistä |Olli Rimpineva |:thumbsdown:     |
+|Raspberryn boottaaminen Kiosk tilaan|Matias Kivikoura |:thumbsdown:    |
+
+---------------------------------------------------
+
 ### Vko 45
 Projektisuunnitelma lähes valmis. Projektin prestudy repositorio perustettu ja commit-ohjeet kirjoitettu. Aloitettu protojen ja demojen tekeminen seuraavanlaisilla työnjaoilla:
 
