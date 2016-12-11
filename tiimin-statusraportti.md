@@ -3,6 +3,24 @@
 
 ## Tiimin yleistilanne
 
+### Vko 49
+Projektin kick-off keskiviikkona 14.12. Backlogin tekoa ja sprinttien suunnittelua 
+
+Ongelmia:  
+
+Tavoitteet:  
+Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabin avoimien taskien listasta. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas viikon lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:. Jos tavoite on kesken siirtyy se seuraavalle viikolle statuksella :thumbsdown:.
+
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
+|JIRA REST API:n testaaminen|Vesa Kivistö   |:thumbsdown:      |
+|Testityökaluihin tutustuminen |Toni Pajukanta  |:thumbsdown:     |
+|QR-koodien generointi |Olli Rimpineva |:thumbsdown:     |
+|Informaation keruu eri lähteistä |Olli Rimpineva |:thumbsdown:     |
+
+---------------------------------------------------
+
 ### Vko 48
 Asiakkaan kanssa käyty projektisuunnitelma ja vaatimusmäärittely läpi. Projektin kick-off sovittu keskiviikolle 14.12. josta alkaa sprint 0. Projektiosa-alueisiin tutustuminen ja niiden testaaminen jatkuu. 
 
@@ -13,8 +31,8 @@ Tässä osiossa näkyvät viikottaiset tavoitteet, jotka saadaan suoraan Gitlabi
 
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
-|Ember.js tutustuminen|Joel Kortelainen| |
-|Gitlab pipelines tutustuminen |Joel Kortelainen | |
+|Ember.js tutustuminen|Joel Kortelainen|:thumbsup: |
+|Gitlab pipelines tutustuminen |Joel Kortelainen |:thumbsup: |
 |YQL tutustuminen/testaaminen |Markus Malm    |:thumbsdown:    |
 |JIRA REST API:n testaaminen|Vesa Kivistö   |:thumbsdown:      |
 |Testityökaluihin tutustuminen |Toni Pajukanta  |:thumbsdown:     |
