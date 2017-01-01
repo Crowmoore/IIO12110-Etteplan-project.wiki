@@ -3,7 +3,7 @@
 
 ## Tiimin yleistilanne
 
-### Vko 50 - Sprint 0
+### Sprint 0
 Sprint 0 aloitettu ja se tulee kestämään aina tammikuun 14. päivään asti. Sprint 0:n tarkoituksena on antaa ihmisille mahdollisuus nauttia joululomasta tai vaihtoehtoisesti aloittaa työskentelemään projektin parissa. Tavoitteena on kuitenkin saada projektin runko valmiiksi. Tähän sisältyy projektin kokonaisarkkitehtuurin määrittely, frameworkien alustaminen, koontiketjun rakentaminen ja tietokannan alustaminen.
 
 Tavoitteet:  
@@ -14,9 +14,9 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 |Design back-end architecture |Joel Kortelainen    |:thumbsup:    |
 |Define project architecture|Joel Kortelainen   |:thumbsup:      |
 |Setup Ember.js framework |Joel Kortelainen  |:thumbsup:     |
-|Setup build pipelines for docker deployment |Joel Kortelainen |     |
-|Setup automated testing | |     |
-|Setup the database| |  |
+|Setup build pipelines for docker deployment |Joel Kortelainen |:thumbsup:     |
+|Setup automated testing |Joel Kortelainen |     |
+|Setup the database|Joel Kortelainen |:thumbsup:  |
 
 ---------------------------------------------------
 
