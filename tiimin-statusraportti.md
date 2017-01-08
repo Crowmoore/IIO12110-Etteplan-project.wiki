@@ -4,7 +4,7 @@
 ## Tiimin yleistilanne
 
 ### Sprint 0
-Sprint 0 aloitettu ja se tulee kestämään aina tammikuun 14. päivään asti. Sprint 0:n tarkoituksena on antaa ihmisille mahdollisuus nauttia joululomasta tai vaihtoehtoisesti aloittaa työskentelemään projektin parissa. Tavoitteena on kuitenkin saada projektin runko valmiiksi. Tähän sisältyy projektin kokonaisarkkitehtuurin määrittely, frameworkien alustaminen, koontiketjun rakentaminen ja tietokannan alustaminen.
+Sprint 0 aloitettu ja se tulee kestämään aina tammikuun 11. päivään asti. Sprint 0:n tarkoituksena on antaa ihmisille mahdollisuus nauttia joululomasta tai vaihtoehtoisesti aloittaa työskentelemään projektin parissa. Tavoitteena on kuitenkin saada projektin runko valmiiksi. Tähän sisältyy projektin kokonaisarkkitehtuurin määrittely, frameworkien alustaminen, koontiketjun rakentaminen ja tietokannan alustaminen.
 
 Tavoitteet:  
 Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Gitlabin milestoneista. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas sprintin lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:.
