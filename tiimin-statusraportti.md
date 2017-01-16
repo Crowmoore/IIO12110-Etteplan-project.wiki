@@ -18,7 +18,7 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 |Define project architecture|Joel Kortelainen   |:thumbsup:      |
 |Setup Ember.js framework |Joel Kortelainen  |:thumbsup:     |
 |Setup build pipelines for docker deployment |Joel Kortelainen |:thumbsup:     |
-|Setup automated testing |Joel Kortelainen |     |
+|Setup automated testing |Joel Kortelainen |:thumbsup:     |
 |Setup the database|Joel Kortelainen |:thumbsup:  |
 
 ---------------------------------------------------
