@@ -3,6 +3,27 @@
 
 ## Tiimin yleistilanne
 
+### Sprint 1
+Sprint 1 on käynnistynyt ja kestää tammikuun 25. päivään saakka. Kyseessä on tavallista lyhyempi sprint joten tekemistä riittää. Tarkoituksena on rakentaa sprint 0:ssa kasatun pohjan päälle widgettejä, admin paneeli, alustaa Raspberry Pi demojen esittämistä varten, rekisteröityminen ja sisäänkirjautuminen sekä OAuth2.0 authorisaatio. 
+
+Tavoitteet:  
+Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Gitlabin milestoneista. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas sprintin lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:.
+
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|Setup automated testing |Joel Kortelainen |:thumbsup:   |
+|Install Docker on Raspberry Pi |Olli Rimpineva    |    |
+|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode on boot |Olli Rimpineva   |   |
+|Implement registering and logging in   |    |    |
+|Implement OAuth2.0 authorization   |    |    |
+|Create admin panel  |    |    |
+|Setup dashboard view  |    |    |
+|Create a widget for live video feed  |    |    |
+|Create a widget for RSS feeds |    |    |
+|Create a widget for JIRA graphs |    |    |
+
+---------------------------------------------------
+
 ### Sprint 0
 Sprint 0 aloitettu ja se tulee kestämään aina tammikuun 11. päivään asti. Sprint 0:n tarkoituksena on antaa ihmisille mahdollisuus nauttia joululomasta tai vaihtoehtoisesti aloittaa työskentelemään projektin parissa. Tavoitteena on kuitenkin saada projektin runko valmiiksi. Tähän sisältyy projektin kokonaisarkkitehtuurin määrittely, frameworkien alustaminen, koontiketjun rakentaminen ja tietokannan alustaminen.
 
@@ -18,7 +39,7 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 |Define project architecture|Joel Kortelainen   |:thumbsup:      |
 |Setup Ember.js framework |Joel Kortelainen  |:thumbsup:     |
 |Setup build pipelines for docker deployment |Joel Kortelainen |:thumbsup:     |
-|Setup automated testing |Joel Kortelainen |:thumbsup:     |
+|Setup automated testing |Joel Kortelainen |:thumbsdown:     |
 |Setup the database|Joel Kortelainen |:thumbsup:  |
 
 ---------------------------------------------------
