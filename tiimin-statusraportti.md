@@ -18,9 +18,9 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 |Implement OAuth2.0 authorization   |    |    |
 |Create admin panel  |    |    |
 |Setup dashboard view  |    |    |
-|Create a widget for live video feed  |    |    |
-|Create a widget for RSS feeds |    |    |
-|Create a widget for JIRA graphs |    |    |
+|Create a widget for live video feed  |Miro Nousiainen    |    |
+|Create a widget for RSS feeds |Markus Malm    |    |
+|Create a widget for JIRA graphs |Vesa Kivistö    |    |
 
 ---------------------------------------------------
 
