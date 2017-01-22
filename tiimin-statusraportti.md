@@ -15,7 +15,7 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 |Install Docker on Raspberry Pi |Olli Rimpineva    |    |
 |Setup Raspberry Pi to automatically start the dashboard in Kiosk mode on boot |Olli Rimpineva   |   |
 |Implement registering and logging in   |    |    |
-|Implement OAuth2.0 authorization   |    |    |
+|Implement OAuth2.0 authorization   |Joel Kortelainen    |    |
 |Create admin panel  |    |    |
 |Setup dashboard view  |    |    |
 |Create a widget for live video feed  |Miro Nousiainen    |    |
