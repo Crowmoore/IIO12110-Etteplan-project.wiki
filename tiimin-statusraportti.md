@@ -3,6 +3,25 @@
 
 ## Tiimin yleistilanne
 
+### Sprint 2
+Sprint 1 saatiin suoritettua lähestulkoon kokonaan. Ensimmäiset widgetit ovat valmiina ja OAuth2-tunnistautumisketju on toiminnassa. Rekisteröinnin ja sisäänkirjautumisen kanssa on vielä pieniä ongelmia ja admin-paneelin rakentamista ei keretty vielä aloittamaan. Tässä sprintissä pääpaino on konkreettisen demon rakentamisessa, eli sprintin lopussa tehtyjen widgettien tulisi pyöriä Raspberry Pi:llä. Admin-paneeli on myöskin tarkoituksena saada valmiiksi.
+
+Tavoitteet:  
+Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Gitlabin milestoneista. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas sprintin lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:.
+
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode when booted |Olli Rimpineva    |    |
+|Dashboard support all created widgets | | |
+|Dashboard running in Docker container on Raspberry Pi| | |
+|Dynamic configuration of components | | |
+|Unified configs for widgets | | |
+|Setup the dashboard view  |  |  |
+|Create admin panel  |  | |
+|Implement registering and logging in  |Joel Kortelainen  |  |
+
+---------------------------------------------------
+
 ### Sprint 1
 Sprint 1 on käynnistynyt ja kestää tammikuun 25. päivään saakka. Kyseessä on tavallista lyhyempi sprint joten tekemistä riittää. Tarkoituksena on rakentaa sprint 0:ssa kasatun pohjan päälle widgettejä, admin paneeli, alustaa Raspberry Pi demojen esittämistä varten, rekisteröityminen ja sisäänkirjautuminen sekä OAuth2.0 authorisaatio. 
 
@@ -12,15 +31,15 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
 |Setup automated testing |Joel Kortelainen |:thumbsup:   |
-|Install Docker on Raspberry Pi |Olli Rimpineva    |    |
-|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode on boot |Olli Rimpineva   |   |
-|Implement registering and logging in   |    |    |
-|Implement OAuth2.0 authorization   |Joel Kortelainen    |    |
-|Create admin panel  |    |    |
-|Setup dashboard view  |    |    |
-|Create a widget for live video feed  |Miro Nousiainen    |    |
-|Create a widget for RSS feeds |Markus Malm    |    |
-|Create a widget for JIRA graphs |Vesa Kivistö    |    |
+|Install Docker on Raspberry Pi |Olli Rimpineva    |:thumbsup:    |
+|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode on boot |Olli Rimpineva   |:thumbsdown:   |
+|Implement registering and logging in   |Joel Kortelainen    |:thumbsdown:    |
+|Implement OAuth2.0 authorization   |Joel Kortelainen    |:thumbsup:    |
+|Create admin panel  |    |:thumbsdown:    |
+|Setup dashboard view  |    |:thumbsdown:    |
+|Create a widget for live video feed  |Miro Nousiainen    |:thumbsup:    |
+|Create a widget for RSS feeds |Markus Malm    |:thumbsup:    |
+|Create a widget for JIRA graphs |Vesa Kivistö    |:thumbsup:    |
 
 ---------------------------------------------------
 
