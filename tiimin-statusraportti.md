@@ -24,26 +24,6 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 
 ---------------------------------------------------
 
-### Sprint 0
-Sprint 0 aloitettu ja se tulee kestämään aina tammikuun 11. päivään asti. Sprint 0:n tarkoituksena on antaa ihmisille mahdollisuus nauttia joululomasta tai vaihtoehtoisesti aloittaa työskentelemään projektin parissa. Tavoitteena on kuitenkin saada projektin runko valmiiksi. Tähän sisältyy projektin kokonaisarkkitehtuurin määrittely, frameworkien alustaminen, koontiketjun rakentaminen ja tietokannan alustaminen.
-
-### Päivitys 15.1.2017
-Sairauden takia sprint review jouduttiin siirtämään maanantaille 15.1.2017. Sprint 0:n tehtävät on pääosin tehty, vielä mietinnän alla on oikean testiframeworkin valitseminen serverin päähän. Tästä asiasta keskustellaan sprint review palaverissa ja toimitaan tehtyjen päätösten perusteella.
-
-Tavoitteet:  
-Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Gitlabin milestoneista. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas sprintin lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:.
-
-|Tavoite   |Vastuuhenkilö   |Status    |
-|----------|----------------|----------|
-|Design back-end architecture |Joel Kortelainen    |:thumbsup:    |
-|Define project architecture|Joel Kortelainen   |:thumbsup:      |
-|Setup Ember.js framework |Joel Kortelainen  |:thumbsup:     |
-|Setup build pipelines for docker deployment |Joel Kortelainen |:thumbsup:     |
-|Setup automated testing |Joel Kortelainen |:thumbsdown:     |
-|Setup the database|Joel Kortelainen |:thumbsup:  |
-
----------------------------------------------------
-
 [Vanhat raportit](vanhat-raportit)
 
 ## Tuntikirjaukset
