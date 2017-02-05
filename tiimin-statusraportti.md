@@ -12,13 +12,13 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
 |Setup Raspberry Pi to automatically start the dashboard in Kiosk mode when booted |Olli Rimpineva    |    |
-|Dashboard support all created widgets | | |
-|Dashboard running in Docker container on Raspberry Pi| | |
+|Dashboard support all created widgets |Miro Nousiainen | |
+|Dashboard running in Docker container on Raspberry Pi|Vesa Kivistö |:thumbsup: |
 |Dynamic configuration of components | | |
-|Unified configs for widgets | | |
+|Unified configs for widgets |Vesa Kivistö |:thumbsup: |
 |Setup the dashboard view  |  |  |
-|Create admin panel  |  | |
-|Implement registering and logging in  |Joel Kortelainen  |  |
+|Create admin panel  |Vesa Kivistö | |
+|Implement registering and logging in  |Joel Kortelainen  |:thumbsup:  |
 
 ---------------------------------------------------
 
