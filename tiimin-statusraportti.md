@@ -3,6 +3,23 @@
 
 ## Tiimin yleistilanne
 
+### Sprint 3
+Sprint 2:ssa saimme valmiiksi widgettien yhtenäiset konfiguraatiot, reititykset ja tietokantamallit. Kaikki widgetit toimivat yhdessä dashboardissa ja rekisteröityminen ja sisäänkirjautuminen on toiminnassa. Admin paneelin kanssa riittää vielä työtä, kuten widgettien luominen, päivittäminen ja poistaminen, käyttäjien hallinta jne. Myöskin kovan mietinnän alla on kuinka toteutamme käynnissä olevien widgettien päivittämisen.
+
+Tavoitteet:  
+Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Gitlabin milestoneista. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas sprintin lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:.
+
+|Tavoite   |Vastuuhenkilö   |Status    |
+|----------|----------------|----------|
+|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode when booted |Markus Malm    |   |
+|Front-end error handling |Joel Kortelainen | |
+|Dynamic configuration of components |Joel Kortelainen | |
+|Create admin panel  |Vesa Kivistö  | |
+|Connect admin panel to database  | |  |
+|Switch password encryption to front-end| | |
+
+---------------------------------------------------
+
 ### Sprint 2
 Sprint 1 saatiin suoritettua lähestulkoon kokonaan. Ensimmäiset widgetit ovat valmiina ja OAuth2-tunnistautumisketju on toiminnassa. Rekisteröinnin ja sisäänkirjautumisen kanssa on vielä pieniä ongelmia ja admin-paneelin rakentamista ei keretty vielä aloittamaan. Tässä sprintissä pääpaino on konkreettisen demon rakentamisessa, eli sprintin lopussa tehtyjen widgettien tulisi pyöriä Raspberry Pi:llä. Admin-paneeli on myöskin tarkoituksena saada valmiiksi.
 
@@ -11,13 +28,13 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 
 |Tavoite   |Vastuuhenkilö   |Status    |
 |----------|----------------|----------|
-|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode when booted |Olli Rimpineva    |    |
-|Dashboard support all created widgets |Miro Nousiainen | |
+|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode when booted |Olli Rimpineva    |:thumbsdown:    |
+|Dashboard support all created widgets |Miro Nousiainen |:thumbsup: |
 |Dashboard running in Docker container on Raspberry Pi|Vesa Kivistö |:thumbsup: |
-|Dynamic configuration of components | | |
+|Dynamic configuration of components |Joel Kortelainen |:thumbsdown: |
 |Unified configs for widgets |Vesa Kivistö |:thumbsup: |
-|Setup the dashboard view  |  |  |
-|Create admin panel  |Vesa Kivistö | |
+|Setup the dashboard view  |  |:thumbsdown:  |
+|Create admin panel  |Vesa Kivistö |thumbsdown: |
 |Implement registering and logging in  |Joel Kortelainen  |:thumbsup:  |
 
 ---------------------------------------------------
