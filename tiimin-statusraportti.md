@@ -22,27 +22,6 @@ Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Git
 
 ---------------------------------------------------
 
-### Sprint 1
-Sprint 1 on käynnistynyt ja kestää tammikuun 25. päivään saakka. Kyseessä on tavallista lyhyempi sprint joten tekemistä riittää. Tarkoituksena on rakentaa sprint 0:ssa kasatun pohjan päälle widgettejä, admin paneeli, alustaa Raspberry Pi demojen esittämistä varten, rekisteröityminen ja sisäänkirjautuminen sekä OAuth2.0 authorisaatio. 
-
-Tavoitteet:  
-Tässä osiossa näkyvät sprint-kohtaiset tavoitteet, jotka saadaan suoraan Gitlabin milestoneista. Valmista tavoitetta merkataan ikonilla :thumbsup: kun taas sprintin lopussa vielä kesken olevaa merkataan ikonilla :thumbsdown:.
-
-|Tavoite   |Vastuuhenkilö   |Status    |
-|----------|----------------|----------|
-|Setup automated testing |Joel Kortelainen |:thumbsup:   |
-|Install Docker on Raspberry Pi |Olli Rimpineva    |:thumbsup:    |
-|Setup Raspberry Pi to automatically start the dashboard in Kiosk mode on boot |Olli Rimpineva   |:thumbsdown:   |
-|Implement registering and logging in   |Joel Kortelainen    |:thumbsdown:    |
-|Implement OAuth2.0 authorization   |Joel Kortelainen    |:thumbsup:    |
-|Create admin panel  |    |:thumbsdown:    |
-|Setup dashboard view  |    |:thumbsdown:    |
-|Create a widget for live video feed  |Miro Nousiainen    |:thumbsup:    |
-|Create a widget for RSS feeds |Markus Malm    |:thumbsup:    |
-|Create a widget for JIRA graphs |Vesa Kivistö    |:thumbsup:    |
-
----------------------------------------------------
-
 [Vanhat raportit](vanhat-raportit)
 
 ## Tuntikirjaukset
